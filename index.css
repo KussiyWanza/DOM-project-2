@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Body styling starts*/
+body {
+  display: flex;
+  justify-content: center;
+}
+/*Body styling ends*/
+
+/*Main div tag styling starts*/
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: beige;
+  padding: 3rem;
+  margin-top: 5rem;
+  width: 50%;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+#color-box {
+  width: 50%;
+  height: 50%;
+  background-color: white;
+  margin: 1rem;
+  padding: 7rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+#change-color-btn {
+  border: none;
+  outline: none;
+  padding: 1rem;
+  background-color: aquamarine;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+#change-color-btn:hover {
+  background-color: orangered;
+  color: white;
+}
+#change-color-btn:active {
+  box-shadow: none;
+  padding: 0.9rem;
+}
+/*Main div tag styling starts ends*/
